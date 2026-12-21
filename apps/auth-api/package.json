@@ -36,13 +36,13 @@
     "class-variance-authority": "catalog:",
     "fflate": "catalog:",
     "jose": "catalog:",
-    "solid-js": "2.0.0-rc.0",
+    "solid-js": "2.0.5",
     "yaml": "catalog:",
     "zod": "catalog:",
     "@openbot/ui": "workspace:*"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "1.52.1",
+    "@cloudflare/vite-plugin": "1.72.3",
     "@cloudflare/workers-types": "catalog:",
     "@solidjs/testing-library": "catalog:",
     "@solidjs/vite-plugin": "catalog:",
